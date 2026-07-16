@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Claude Code"
+  short_description: "Continue work from a Claude Code session"
+  default_prompt: "Use $resume-claude-code to continue a named or latest Claude Code session for this workspace."
